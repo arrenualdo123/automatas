@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------------------------------------------------
+PILA                           | PILA SEM         | ENTRADA                                                      | ACCIÓN
+-------------------------------------------------------------------------------------------------------------------------
+0                              | -                | ( id + id * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | s8
+0 8                            | - -              | id + id * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | s11
+0 8 11                         | - - X            | + id * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | r23
+0 8 7                          | - - X            | + id * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | r19
+0 8 6                          | - - X            | + id * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | r15
+0 8 5                          | - - X            | + id * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | s25
+0 8 5 25                       | - - X -          | id * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | s11
+0 8 5 25 11                    | - - X - X        | * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | r23
+0 8 5 25 7                     | - - X - X        | * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | r19
+0 8 5 25 41                    | - - X - X        | * id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | s27
+0 8 5 25 41 27                 | - - X - X -      | id id / id >= id ) && ( id < id || id != id ) && ( true && false ) $ | s11
+❌ ERROR: Token inesperado id

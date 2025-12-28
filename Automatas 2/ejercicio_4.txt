@@ -1,0 +1,139 @@
+--------------------------------------------------------------------------------------------------------------------------------
+PILA                           | PILA SEM         | PILA TEMP                      | ENTRADA                            | ACCIÓN
+--------------------------------------------------------------------------------------------------------------------------------
+0                              | -                | -                              | ! ( ( id + id * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s9
+0 9                            | - -              | - -                            | ( ( id + id * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s8
+0 9 8                          | - - -            | - - -                          | ( id + id * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s8
+0 9 8 8                        | - - - -          | - - - -                        | id + id * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s11
+0 9 8 8 11                     | - - - - X        | - - - - id                     | + id * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r23
+0 9 8 8 7                      | - - - - X        | - - - - id                     | + id * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r19
+0 9 8 8 6                      | - - - - X        | - - - - id                     | + id * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r15
+0 9 8 8 5                      | - - - - X        | - - - - id                     | + id * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s25
+0 9 8 8 5 25                   | - - - - X -      | - - - - id -                   | id * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s11
+0 9 8 8 5 25 11                | - - - - X - X    | - - - - id - id                | * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r23
+0 9 8 8 5 25 7                 | - - - - X - X    | - - - - id - id                | * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r19
+0 9 8 8 5 25 41                | - - - - X - X    | - - - - id - id                | * id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s27
+0 9 8 8 5 25 41 27             | - - - - X - X -  | - - - - id - id -              | id / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s11
+0 9 8 8 5 25 41 27 11          | - - - - X - X - X | - - - - id - id - id           | / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r23
+0 9 8 8 5 25 41 27 43          | - - - - X - X - X | - - - - id - id - id           | / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r16
+0 9 8 8 5 25 41                | - - - - X - I    | - - - - id - t1                | / id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s28
+0 9 8 8 5 25 41 28             | - - - - X - I -  | - - - - id - t1 -              | id - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s11
+0 9 8 8 5 25 41 28 11          | - - - - X - I - X | - - - - id - t1 - id           | - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r23
+0 9 8 8 5 25 41 28 44          | - - - - X - I - X | - - - - id - t1 - id           | - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r17
+0 9 8 8 5 25 41                | - - - - X - I    | - - - - id - t2                | - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r13
+0 9 8 8 5                      | - - - - I        | - - - - t3                     | - id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s26
+0 9 8 8 5 26                   | - - - - I -      | - - - - t3 -                   | id < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s11
+0 9 8 8 5 26 11                | - - - - I - X    | - - - - t3 - id                | < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r23
+0 9 8 8 5 26 7                 | - - - - I - X    | - - - - t3 - id                | < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r19
+0 9 8 8 5 26 42                | - - - - I - X    | - - - - t3 - id                | < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r14
+0 9 8 8 5                      | - - - - I        | - - - - t4                     | < num ) && ( id != id || id == id ) && ( true || false ) ) $ | r12
+0 9 8 8 4                      | - - - - I        | - - - - t4                     | < num ) && ( id != id || id == id ) && ( true || false ) ) $ | s21
+0 9 8 8 4 21                   | - - - - I -      | - - - - t4 -                   | num ) && ( id != id || id == id ) && ( true || false ) ) $ | s11
+0 9 8 8 4 21 11                | - - - - I - X    | - - - - t4 - num               | ) && ( id != id || id == id ) && ( true || false ) ) $ | r23
+0 9 8 8 4 21 7                 | - - - - I - X    | - - - - t4 - num               | ) && ( id != id || id == id ) && ( true || false ) ) $ | r19
+0 9 8 8 4 21 6                 | - - - - I - X    | - - - - t4 - num               | ) && ( id != id || id == id ) && ( true || false ) ) $ | r15
+0 9 8 8 4 21 37                | - - - - I - X    | - - - - t4 - num               | ) && ( id != id || id == id ) && ( true || false ) ) $ | r8
+0 9 8 8 4                      | - - - - B        | - - - - t5                     | ) && ( id != id || id == id ) && ( true || false ) ) $ | r7
+0 9 8 8 3                      | - - - - B        | - - - - t5                     | ) && ( id != id || id == id ) && ( true || false ) ) $ | r4
+0 9 8 8 2                      | - - - - B        | - - - - t5                     | ) && ( id != id || id == id ) && ( true || false ) ) $ | r2
+0 9 8 8 30                     | - - - - B        | - - - - t5                     | ) && ( id != id || id == id ) && ( true || false ) ) $ | s46
+0 9 8 8 30 46                  | - - - - B -      | - - - - t5 -                   | && ( id != id || id == id ) && ( true || false ) ) $ | r20
+0 9 8 7                        | - - - B          | - - - t5                       | && ( id != id || id == id ) && ( true || false ) ) $ | r19
+0 9 8 6                        | - - - B          | - - - t5                       | && ( id != id || id == id ) && ( true || false ) ) $ | r15
+0 9 8 5                        | - - - B          | - - - t5                       | && ( id != id || id == id ) && ( true || false ) ) $ | r12
+0 9 8 4                        | - - - B          | - - - t5                       | && ( id != id || id == id ) && ( true || false ) ) $ | r7
+0 9 8 3                        | - - - B          | - - - t5                       | && ( id != id || id == id ) && ( true || false ) ) $ | r4
+0 9 8 2                        | - - - B          | - - - t5                       | && ( id != id || id == id ) && ( true || false ) ) $ | s18
+0 9 8 2 18                     | - - - B -        | - - - t5 -                     | ( id != id || id == id ) && ( true || false ) ) $ | s8
+0 9 8 2 18 8                   | - - - B - -      | - - - t5 - -                   | id != id || id == id ) && ( true || false ) ) $ | s11
+0 9 8 2 18 8 11                | - - - B - - X    | - - - t5 - - id                | != id || id == id ) && ( true || false ) ) $ | r23
+0 9 8 2 18 8 7                 | - - - B - - X    | - - - t5 - - id                | != id || id == id ) && ( true || false ) ) $ | r19
+0 9 8 2 18 8 6                 | - - - B - - X    | - - - t5 - - id                | != id || id == id ) && ( true || false ) ) $ | r15
+0 9 8 2 18 8 5                 | - - - B - - X    | - - - t5 - - id                | != id || id == id ) && ( true || false ) ) $ | r12
+0 9 8 2 18 8 4                 | - - - B - - X    | - - - t5 - - id                | != id || id == id ) && ( true || false ) ) $ | r7
+0 9 8 2 18 8 3                 | - - - B - - X    | - - - t5 - - id                | != id || id == id ) && ( true || false ) ) $ | s20
+0 9 8 2 18 8 3 20              | - - - B - - X -  | - - - t5 - - id -              | id || id == id ) && ( true || false ) ) $ | s11
+0 9 8 2 18 8 3 20 11           | - - - B - - X - X | - - - t5 - - id - id           | || id == id ) && ( true || false ) ) $ | r23
+0 9 8 2 18 8 3 20 7            | - - - B - - X - X | - - - t5 - - id - id           | || id == id ) && ( true || false ) ) $ | r19
+0 9 8 2 18 8 3 20 6            | - - - B - - X - X | - - - t5 - - id - id           | || id == id ) && ( true || false ) ) $ | r15
+0 9 8 2 18 8 3 20 5            | - - - B - - X - X | - - - t5 - - id - id           | || id == id ) && ( true || false ) ) $ | r12
+0 9 8 2 18 8 3 20 36           | - - - B - - X - X | - - - t5 - - id - id           | || id == id ) && ( true || false ) ) $ | r6
+0 9 8 2 18 8 3                 | - - - B - - B    | - - - t5 - - t6                | || id == id ) && ( true || false ) ) $ | r4
+0 9 8 2 18 8 2                 | - - - B - - B    | - - - t5 - - t6                | || id == id ) && ( true || false ) ) $ | r2
+0 9 8 2 18 8 30                | - - - B - - B    | - - - t5 - - t6                | || id == id ) && ( true || false ) ) $ | s17
+0 9 8 2 18 8 30 17             | - - - B - - B -  | - - - t5 - - t6 -              | id == id ) && ( true || false ) ) $ | s11
+0 9 8 2 18 8 30 17 11          | - - - B - - B - X | - - - t5 - - t6 - id           | == id ) && ( true || false ) ) $   | r23
+0 9 8 2 18 8 30 17 7           | - - - B - - B - X | - - - t5 - - t6 - id           | == id ) && ( true || false ) ) $   | r19
+0 9 8 2 18 8 30 17 6           | - - - B - - B - X | - - - t5 - - t6 - id           | == id ) && ( true || false ) ) $   | r15
+0 9 8 2 18 8 30 17 5           | - - - B - - B - X | - - - t5 - - t6 - id           | == id ) && ( true || false ) ) $   | r12
+0 9 8 2 18 8 30 17 4           | - - - B - - B - X | - - - t5 - - t6 - id           | == id ) && ( true || false ) ) $   | r7
+0 9 8 2 18 8 30 17 3           | - - - B - - B - X | - - - t5 - - t6 - id           | == id ) && ( true || false ) ) $   | s19
+0 9 8 2 18 8 30 17 3 19        | - - - B - - B - X - | - - - t5 - - t6 - id -         | id ) && ( true || false ) ) $      | s11
+0 9 8 2 18 8 30 17 3 19 11     | - - - B - - B - X - X | - - - t5 - - t6 - id - id      | ) && ( true || false ) ) $         | r23
+0 9 8 2 18 8 30 17 3 19 7      | - - - B - - B - X - X | - - - t5 - - t6 - id - id      | ) && ( true || false ) ) $         | r19
+0 9 8 2 18 8 30 17 3 19 6      | - - - B - - B - X - X | - - - t5 - - t6 - id - id      | ) && ( true || false ) ) $         | r15
+0 9 8 2 18 8 30 17 3 19 5      | - - - B - - B - X - X | - - - t5 - - t6 - id - id      | ) && ( true || false ) ) $         | r12
+0 9 8 2 18 8 30 17 3 19 35     | - - - B - - B - X - X | - - - t5 - - t6 - id - id      | ) && ( true || false ) ) $         | r5
+0 9 8 2 18 8 30 17 3           | - - - B - - B - B | - - - t5 - - t6 - t7           | ) && ( true || false ) ) $         | r4
+0 9 8 2 18 8 30 17 33          | - - - B - - B - B | - - - t5 - - t6 - t7           | ) && ( true || false ) ) $         | r1
+0 9 8 2 18 8 30                | - - - B - - B    | - - - t5 - - t8                | ) && ( true || false ) ) $         | s46
+0 9 8 2 18 8 30 46             | - - - B - - B -  | - - - t5 - - t8 -              | && ( true || false ) ) $           | r20
+0 9 8 2 18 7                   | - - - B - B      | - - - t5 - t8                  | && ( true || false ) ) $           | r19
+0 9 8 2 18 6                   | - - - B - B      | - - - t5 - t8                  | && ( true || false ) ) $           | r15
+0 9 8 2 18 5                   | - - - B - B      | - - - t5 - t8                  | && ( true || false ) ) $           | r12
+0 9 8 2 18 4                   | - - - B - B      | - - - t5 - t8                  | && ( true || false ) ) $           | r7
+0 9 8 2 18 34                  | - - - B - B      | - - - t5 - t8                  | && ( true || false ) ) $           | r3
+0 9 8 2                        | - - - B          | - - - t9                       | && ( true || false ) ) $           | s18
+0 9 8 2 18                     | - - - B -        | - - - t9 -                     | ( true || false ) ) $              | s8
+0 9 8 2 18 8                   | - - - B - -      | - - - t9 - -                   | true || false ) ) $                | s15
+0 9 8 2 18 8 15                | - - - B - - B    | - - - t9 - - true              | || false ) ) $                     | r27
+0 9 8 2 18 8 7                 | - - - B - - B    | - - - t9 - - true              | || false ) ) $                     | r19
+0 9 8 2 18 8 6                 | - - - B - - B    | - - - t9 - - true              | || false ) ) $                     | r15
+0 9 8 2 18 8 5                 | - - - B - - B    | - - - t9 - - true              | || false ) ) $                     | r12
+0 9 8 2 18 8 4                 | - - - B - - B    | - - - t9 - - true              | || false ) ) $                     | r7
+0 9 8 2 18 8 3                 | - - - B - - B    | - - - t9 - - true              | || false ) ) $                     | r4
+0 9 8 2 18 8 2                 | - - - B - - B    | - - - t9 - - true              | || false ) ) $                     | r2
+0 9 8 2 18 8 30                | - - - B - - B    | - - - t9 - - true              | || false ) ) $                     | s17
+0 9 8 2 18 8 30 17             | - - - B - - B -  | - - - t9 - - true -            | false ) ) $                        | s16
+0 9 8 2 18 8 30 17 16          | - - - B - - B - B | - - - t9 - - true - false      | ) ) $                              | r28
+0 9 8 2 18 8 30 17 7           | - - - B - - B - B | - - - t9 - - true - false      | ) ) $                              | r19
+0 9 8 2 18 8 30 17 6           | - - - B - - B - B | - - - t9 - - true - false      | ) ) $                              | r15
+0 9 8 2 18 8 30 17 5           | - - - B - - B - B | - - - t9 - - true - false      | ) ) $                              | r12
+0 9 8 2 18 8 30 17 4           | - - - B - - B - B | - - - t9 - - true - false      | ) ) $                              | r7
+0 9 8 2 18 8 30 17 3           | - - - B - - B - B | - - - t9 - - true - false      | ) ) $                              | r4
+0 9 8 2 18 8 30 17 33          | - - - B - - B - B | - - - t9 - - true - false      | ) ) $                              | r1
+0 9 8 2 18 8 30                | - - - B - - B    | - - - t9 - - t10               | ) ) $                              | s46
+0 9 8 2 18 8 30 46             | - - - B - - B -  | - - - t9 - - t10 -             | ) $                                | r20
+0 9 8 2 18 7                   | - - - B - B      | - - - t9 - t10                 | ) $                                | r19
+0 9 8 2 18 6                   | - - - B - B      | - - - t9 - t10                 | ) $                                | r15
+0 9 8 2 18 5                   | - - - B - B      | - - - t9 - t10                 | ) $                                | r12
+0 9 8 2 18 4                   | - - - B - B      | - - - t9 - t10                 | ) $                                | r7
+0 9 8 2 18 34                  | - - - B - B      | - - - t9 - t10                 | ) $                                | r3
+0 9 8 2                        | - - - B          | - - - t11                      | ) $                                | r2
+0 9 8 30                       | - - - B          | - - - t11                      | ) $                                | s46
+0 9 8 30 46                    | - - - B -        | - - - t11 -                    | $                                  | r20
+0 9 31                         | - - B            | - - t11                        | $                                  | r21
+0 7                            | - B              | - t12                          | $                                  | r19
+0 6                            | - B              | - t12                          | $                                  | r15
+0 5                            | - B              | - t12                          | $                                  | r12
+0 4                            | - B              | - t12                          | $                                  | r7
+0 3                            | - B              | - t12                          | $                                  | r4
+0 2                            | - B              | - t12                          | $                                  | r2
+0 1                            | - B              | - t12                          | $                                  | acc
+--------------------------------------------------------------------------------------------------------------------------------
+✅ CADENA VÁLIDA (SINTAXIS Y TIPOS CORRECTOS)
+
+TAC (cuádruplos):
+op       arg1         arg2         res     
+*        id           id           t1      
+/        t1           id           t2      
++        id           t2           t3      
+-        t3           id           t4      
+<        t4           num          t5      
+!=       id           id           t6      
+==       id           id           t7      
+||       t6           t7           t8      
+&&       t5           t8           t9      
+||       true         false        t10     
+&&       t9           t10          t11     
+!        t11          -            t12     

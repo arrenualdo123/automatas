@@ -1,0 +1,416 @@
+Estado I0:
+E' → • E
+E → • E || R
+E → • R
+R → • R && A
+R → • A
+A → • A == T
+A → • A != T
+A → • T
+T → • T < M
+T → • T > M
+T → • T <= M
+T → • T >= M
+T → • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I1:
+E' → E •
+E → E • || R
+Estado I2:
+E → R •
+R → R • && A
+Estado I3:
+R → A •
+A → A • == T
+A → A • != T
+Estado I4:
+A → T •
+T → T • < M
+T → T • > M
+T → T • <= M
+T → T • >= M
+Estado I5:
+T → M •
+M → M • + S
+M → M • - S
+Estado I6:
+M → S •
+S → S • * F
+S → S • / F
+S → S • % F
+Estado I7:
+S → F •
+Estado I8:
+F → ( • E )
+E → • E || R
+E → • R
+R → • R && A
+R → • A
+A → • A == T
+A → • A != T
+A → • T
+T → • T < M
+T → • T > M
+T → • T <= M
+T → • T >= M
+T → • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I9:
+F → ! • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I10:
+F → - • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I11:
+F → id •
+Estado I12:
+F → num •
+Estado I13:
+F → deci •
+Estado I14:
+F → text •
+Estado I15:
+F → true •
+Estado I16:
+F → false •
+Estado I17:
+E → E || • R
+R → • R && A
+R → • A
+A → • A == T
+A → • A != T
+A → • T
+T → • T < M
+T → • T > M
+T → • T <= M
+T → • T >= M
+T → • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I18:
+R → R && • A
+A → • A == T
+A → • A != T
+A → • T
+T → • T < M
+T → • T > M
+T → • T <= M
+T → • T >= M
+T → • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I19:
+A → A == • T
+T → • T < M
+T → • T > M
+T → • T <= M
+T → • T >= M
+T → • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I20:
+A → A != • T
+T → • T < M
+T → • T > M
+T → • T <= M
+T → • T >= M
+T → • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I21:
+T → T < • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I22:
+T → T > • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I23:
+T → T <= • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I24:
+T → T >= • M
+M → • M + S
+M → • M - S
+M → • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I25:
+M → M + • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I26:
+M → M - • S
+S → • S * F
+S → • S / F
+S → • S % F
+S → • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I27:
+S → S * • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I28:
+S → S / • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I29:
+S → S % • F
+F → • ( E )
+F → • ! F
+F → • - F
+F → • id
+F → • num
+F → • deci
+F → • text
+F → • true
+F → • false
+Estado I30:
+F → ( E • )
+E → E • || R
+Estado I31:
+F → ! F •
+Estado I32:
+F → - F •
+Estado I33:
+E → E || R •
+R → R • && A
+Estado I34:
+R → R && A •
+A → A • == T
+A → A • != T
+Estado I35:
+A → A == T •
+T → T • < M
+T → T • > M
+T → T • <= M
+T → T • >= M
+Estado I36:
+A → A != T •
+T → T • < M
+T → T • > M
+T → T • <= M
+T → T • >= M
+Estado I37:
+T → T < M •
+M → M • + S
+M → M • - S
+Estado I38:
+T → T > M •
+M → M • + S
+M → M • - S
+Estado I39:
+T → T <= M •
+M → M • + S
+M → M • - S
+Estado I40:
+T → T >= M •
+M → M • + S
+M → M • - S
+Estado I41:
+M → M + S •
+S → S • * F
+S → S • / F
+S → S • % F
+Estado I42:
+M → M - S •
+S → S • * F
+S → S • / F
+S → S • % F
+Estado I43:
+S → S * F •
+Estado I44:
+S → S / F •
+Estado I45:
+S → S % F •
+Estado I46:
+F → ( E ) •
